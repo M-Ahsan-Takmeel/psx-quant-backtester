@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "desktop-commander": {
+      "command": "npx",
+      "args": ["-y", "@wonderwhy-er/desktop-commander"]
+    },
+    "computer-use-linux": {
+      "command": "npx",
+      "args": ["-y", "@agent-sh/computer-use-linux"]
+    }
+  }
+}
